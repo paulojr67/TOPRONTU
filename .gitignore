@@ -1,26 +1,30 @@
 # Flutter/Dart
-# Build outputs (exclude to save space)
-/build/
-/.dart_tool/
+.dart_tool/
 .packages
-.pub-cache/
+build/
 .pub/
 
 # IDE
-.vscode/
 .idea/
 *.iml
+.vscode/
 
-# OS Files
-.DS_Store
-Thumbs.db
+# Platform generated
+android/.gradle/
+android/local.properties
+android/gradle/wrapper/gradle-wrapper.jar
+android/gradlew
+android/gradlew.bat
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+linux/flutter/ephemeral/
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
 
-# Logs
+# Other
 *.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Keep lib/ directory for source code!
-
+.env
+.DS_Store
